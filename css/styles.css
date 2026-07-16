@@ -427,6 +427,7 @@ nav .verde:hover {
 }
 
 .headerInfo h2 {
+    margin-top: 100px;
     font-family:"Paytone one";
     color: #B7F34D;
     font-size: 40px;
@@ -615,11 +616,11 @@ nav .verde:hover {
 }
 
 .education-text h2 {
-    font-size: clamp(16px, 3vw, 24px);
+    font-size: clamp(12px, 2vw, 24px);
 }
 
 .education-text p {
-    font-size: clamp(16px, 2vw, 22px);
+    font-size: clamp(10px, 2vw, 22px);
     font-family: "inter";
 }
 
@@ -632,11 +633,13 @@ nav .verde:hover {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    
 }
 
 .encabezado {
+    margin-top: 100px;
     background-color: #000;
-    margin: 100px 20px 0px 20px;
+    /*margin: 100px 20px 0px 20px;*/
     border-radius: 40px;
 }
 
@@ -648,16 +651,19 @@ nav .verde:hover {
 }
 
 .titulo-contact {
+    text-align: center;
     font-size: clamp(36px, 8vw, 64px);
     margin-top: 120px;
     font-family: "Paytone One";
+    padding: 0px 20px;
 }
 
 .parrafo-contact {
-    font-size: clamp(24px, 4vw, 40px);
+    font-size: clamp(20px, 4vw, 40px);
     text-align: center;
     margin-top: 50px;
     font-family: "inter";
+    padding: 0px 20px;
 }
 
 .correo {
