@@ -356,7 +356,7 @@ nav .verde:hover {
 
 .card h3{
     font-family:"Paytone One";
-    color: #B7F34D;
+    color:#B7F34D;
     font-size: clamp(16px, 2vw, 22px);
     padding-left: 20px;
 }
@@ -387,7 +387,7 @@ nav .verde:hover {
 
 }
 
-.card:hover h1 {
+.card:hover h3 {
     color: #000;
 }
 
